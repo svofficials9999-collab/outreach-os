@@ -1,5 +1,5 @@
-const CACHE = "outreach-os-v2";
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE = "outreach-os-v3";
+const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./bricolage-latin.woff2", "./baloo-telugu.woff2", "./inter-var.woff2", "./noto-telugu-var.woff2"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
