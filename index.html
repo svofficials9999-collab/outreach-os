@@ -443,7 +443,7 @@ nav.tabs{
 }
 .tabs button.add .fab svg{width:23px;height:23px;stroke-width:2.2}
 body.te .tabs button{font-family:'Noto Sans Telugu',sans-serif; font-size:11.5px; letter-spacing:0; text-transform:none; color:#B9B1CA}
-body.te .tabs button.add span{font-size:10px; letter-spacing:0}
+body.te .tabs button.add span{font-size:11px; letter-spacing:0}
 body.te .tabs button.on{color:var(--ember)}
 
 /* ---------- misc ---------- */
@@ -571,7 +571,7 @@ footer.credit{
   <div class="tabs-in">
     <button id="tab-today" onclick="go('today')"><svg class="i"><use href="#i-cal"/></svg><span id="lab-today">ఈరోజు</span></button>
     <button id="tab-board" onclick="go('board')"><svg class="i"><use href="#i-board"/></svg><span id="lab-board">బోర్డ్</span></button>
-    <button class="add" onclick="openLead(null)"><span class="fab"><svg class="i"><use href="#i-plus"/></svg></span><span id="lab-add">కొత్త లీడ్</span></button>
+    <button class="add" onclick="openLead(null)"><span class="fab"><svg class="i"><use href="#i-plus"/></svg></span><span id="lab-add">కొత్త</span></button>
     <button id="tab-leads" onclick="go('leads')"><svg class="i"><use href="#i-users"/></svg><span id="lab-leads">లీడ్స్</span></button>
     <button id="tab-data" onclick="go('data')"><svg class="i"><use href="#i-gear"/></svg><span id="lab-data">డేటా</span></button>
   </div>
@@ -707,7 +707,7 @@ const MSG = {
 /* ============ ui strings ============ */
 const S = {
   te:{
-    today:"ఈరోజు", board:"బోర్డ్", leads:"లీడ్స్", data:"డేటా", addLead:"కొత్త లీడ్",
+    today:"ఈరోజు", board:"బోర్డ్", leads:"లీడ్స్", data:"డేటా", addLead:"కొత్త",
     hello:"నమస్తే", sub:"ఈరోజు ఎవరికి మెసేజ్ పంపాలో ఇక్కడ చూడండి",
     workTitle:"ఈరోజు పని", dueToday:"ఈరోజు", overdue:"లేట్", total:"మొత్తం", wonM:"గెలిచినవి",
     dueTitle:"ఈరోజు పంపాల్సినవి", dueNone:"ఈరోజు ఏమీ లేదు. బాగుంది!",
@@ -739,7 +739,7 @@ const S = {
     openLead:"ఓపెన్", tapCard:"కార్డ్ నొక్కి వివరాలు చూడండి", swipe:"పక్కకి స్వైప్ చేసి అన్ని స్టేజ్‌లు చూడండి"
   },
   en:{
-    today:"Today", board:"Board", leads:"Leads", data:"Data", addLead:"Add lead",
+    today:"Today", board:"Board", leads:"Leads", data:"Data", addLead:"New",
     hello:"Hello", sub:"See who needs a message today",
     workTitle:"Today's work", dueToday:"Today", overdue:"Late", total:"Total", wonM:"Won",
     dueTitle:"Due today", dueNone:"Nothing due today. Good.",
