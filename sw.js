@@ -22,7 +22,7 @@ self.addEventListener("fetch", e => {
                   url.pathname.endsWith("/index.html") || url.pathname.endsWith("/sw.js");
   if (isShell) {
     e.respondWith(
-      fetch(req).then(res => {
+      fetch(new Request(req.url, { cache: "reload", credentials: "same-origin" })).then(res => {
         const copy = res.clone();
         caches.open(CACHE).then(c => c.put(req, copy)).catch(() => {});
         return res;
